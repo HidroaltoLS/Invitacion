@@ -198,7 +198,13 @@
       }
 
       .card-slide:nth-child(1) img,
-      .card-slide:nth-child(2) img,
+      .card-slide:nth-child(2) img {
+        width: min(95.2vw, 532px);
+        max-width: none;
+        max-height: 76vh;
+        transform: none;
+      }
+
       .card-slide:nth-child(3) img {
         width: min(136vw, 760px);
         max-width: none;
@@ -219,7 +225,11 @@
 
     @media (max-width: 480px) {
       .card-slide:nth-child(1) img,
-      .card-slide:nth-child(2) img,
+      .card-slide:nth-child(2) img {
+        width: 102.2vw;
+        max-height: 72vh;
+      }
+
       .card-slide:nth-child(3) img {
         width: 146vw;
         max-height: 72vh;
