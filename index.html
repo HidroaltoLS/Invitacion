@@ -187,46 +187,51 @@
       transform: scale(0.86);
     }
 
-    /* Responsive móvil */
+    /* Responsive móvil: agranda las tarjetas sin afectar escritorio */
     @media (max-width: 768px) {
-      .card-slide:nth-child(1) img,
-      .card-slide:nth-child(2) img {
-        transform: scale(0.7);
-        max-height: 60vh;
+      #stage {
+        padding: 0 4px;
       }
 
+      .card-slide {
+        padding: 0 4px;
+      }
+
+      .card-slide:nth-child(1) img,
+      .card-slide:nth-child(2) img,
       .card-slide:nth-child(3) img {
-        transform: scale(0.7);
-        max-height: 60vh;
+        width: min(136vw, 760px);
+        max-width: none;
+        max-height: 76vh;
+        transform: none;
       }
 
       .card-slide:nth-child(4) img,
       .card-slide:nth-child(5) img,
       .card-slide:nth-child(6) img,
       .card-slide:nth-child(7) img {
-        transform: scale(0.72);
-        max-height: 70vh;
+        width: min(94vw, 520px);
+        max-width: 94vw;
+        max-height: 78vh;
+        transform: none;
       }
     }
 
     @media (max-width: 480px) {
       .card-slide:nth-child(1) img,
-      .card-slide:nth-child(2) img {
-        transform: scale(0.7);
-        max-height: 50vh;
-      }
-
+      .card-slide:nth-child(2) img,
       .card-slide:nth-child(3) img {
-        transform: scale(0.65);
-        max-height: 50vh;
+        width: 146vw;
+        max-height: 72vh;
       }
 
       .card-slide:nth-child(4) img,
       .card-slide:nth-child(5) img,
       .card-slide:nth-child(6) img,
       .card-slide:nth-child(7) img {
-        transform: scale(0.68);
-        max-height: 60vh;
+        width: 96vw;
+        max-width: 96vw;
+        max-height: 76vh;
       }
     }
 
@@ -350,12 +355,12 @@
       }
 
       #bottom-bar {
-        --controls-drop: clamp(0.7rem, 1.8vh, 1rem);
-        padding-top: clamp(2.3rem, 7vh, 3.25rem);
-        padding-bottom: clamp(0.6rem, 1.5vh, 0.85rem);
+        --controls-drop: clamp(0.45rem, 1.2vh, 0.7rem);
+        padding-top: clamp(1.1rem, 3vh, 1.7rem);
+        padding-bottom: clamp(0.45rem, 1.2vh, 0.7rem);
       }
       #bottom-bar.is-ending {
-        padding-top: clamp(1.4rem, 5vh, 2.25rem);
+        padding-top: clamp(0.8rem, 2.5vh, 1.25rem);
         padding-bottom: clamp(0.25rem, 1vh, 0.55rem);
       }
     }
